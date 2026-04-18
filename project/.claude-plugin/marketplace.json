@@ -1,0 +1,15 @@
+{
+  "name": "remote-workspace-local",
+  "owner": {
+    "name": "shengyu"
+  },
+  "plugins": [
+    {
+      "name": "remote-workspace",
+      "description": "Operate on remote SSH hosts via ControlMaster.",
+      "version": "0.1.3",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

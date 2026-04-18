@@ -1,0 +1,27 @@
+{
+  "name": "claude-remote-workspace",
+  "version": "0.1.3",
+  "description": "Operate on remote SSH hosts as first-class Claude Code workspaces.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "claude-remote-workspace": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/server.js",
+    "test:m1": "node scripts/test-m1.mjs",
+    "test:m2": "node scripts/test-m2.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

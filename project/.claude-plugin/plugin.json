@@ -1,0 +1,9 @@
+{
+  "name": "remote-workspace",
+  "version": "0.1.3",
+  "description": "Operate on remote SSH hosts via ControlMaster. Commands: /remote-workspace:connect, /remote-workspace:status, /remote-workspace:exec, /remote-workspace:disconnect.",
+  "author": {
+    "name": "shengyu"
+  },
+  "mcpServers": "./.claude-plugin/.mcp.json"
+}
